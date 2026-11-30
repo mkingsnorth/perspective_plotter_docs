@@ -7,6 +7,9 @@ Preferences
 
 You can adjust color, line thickness, and other aspects of the add-on by going to *Edit -> Preferences -> Add-ons* and expanding the *Perspective Plotter* entry.
 
+.. note::
+   Lines, control points and mouse sensitivity distances automatically scale with your display, so they appear the same size on high resolution screens (such as Retina displays on a Mac, or Windows with display scaling above 100%) and when Blender's *Resolution Scale* is changed. Use *Control Point Size* and *Overall Line Thickness* below to make them larger or smaller.
+
 ======================================================
 General Preferences
 ======================================================
@@ -19,6 +22,16 @@ This will hide the Perspective Plotter side viewport panel when you are not in c
 ======================================================
 Axis Display Preferences
 ======================================================
+
+Control Point Size
+-------------------
+
+Makes all the control points larger or smaller. For example, 2.0 doubles their size. The mouse sensitivity distances grow with them, so larger control points are also easier to grab.
+
+Overall Line Thickness
+-----------------------
+
+Makes all the guide lines thicker or thinner, including the lines to the vanishing points. It multiplies the individual thickness settings below, so you can change everything at once and still fine-tune each line.
 
 X/Y/Z color
 -------------------
@@ -101,7 +114,7 @@ You can display X/Y/Z axis lines when moving a vertex or object if it aids place
 Mouse Sensitivity Preferences
 ======================================================
 
-These parameters change how close the mouse needs to be to a control point.
+These parameters change how close the mouse needs to be to a control point. They are multiplied by *Control Point Size*, and scale with your display.
 
 Axis Point Sensitivity
 ----------------------------------------------
@@ -122,3 +135,8 @@ Measuring Point Sensitivity
 ----------------------------------------------
 
 How close to the Measuring Point the mouse needs to be.
+
+Vanishing Point Sensitivity
+----------------------------------------------
+
+How close to a Vanishing Point the mouse needs to be.
