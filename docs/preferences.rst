@@ -83,6 +83,21 @@ Measurement Line thickness
 
 Change the thickness of the measurement line.
 
+Outline
+---------------------------
+
+Draws a thin dark edge around the guides and control points, so they stand out on light reference images, such as black-on-white line drawings, as well as dark ones. It is on by default.
+
+Outline Color
+---------------------------
+
+Change the color and transparency of the outline.
+
+Outline Thickness
+---------------------------
+
+Change the width of the outline on each side of a line or control point.
+
 ======================================================
 Move Along View Preferences
 ======================================================
