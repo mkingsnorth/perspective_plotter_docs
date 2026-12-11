@@ -150,6 +150,11 @@ The principal point describes where the middle ray of the scene would hit the ca
 
 Switching this setting from *Image Midpoint* to *Manual* will allow you to change where the Principal Point is by clicking and dragging the point in the viewport.  
 
+The **X** and **Y** fields underneath then show where the Principal Point is, as a percentage of the camera frame measured from its bottom left corner (50, 50 is the middle).  Drag or type in them to move the point in one direction at a time, or more precisely than by hand.  The greyed **Camera Shift** line below them shows the camera's resulting Shift X and Y.
+
+.. tip::
+    If the Principal Point sits on top of a vanishing point, clicking grabs whichever of the two is nearest the mouse.
+
 In three point perspective mode, this Principal Point is automatically calculated from all three vanishing points. 
 
 Best described in the documentation for |fSpy|:
